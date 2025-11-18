@@ -1,0 +1,98 @@
+{
+  "plan_name": "NewPlan-2025-11-14-20-23-26",
+  "client_name": "Emma Johnson",
+  "client_dob": "2018-03-15",
+  "client_id": "ASD-2024-001234",
+  "insurance_provider": "Blue Cross Blue Shield",
+  "bcba_provider": "Dr. Sarah Martinez, BCBA",
+  "bcba_credentials": "",
+  "effective_date": "2025-11-14",
+  "expiration_date": "2026-11-14",
+  "format": "docx",
+  "treatment_plan_id": "563dfd3c-8c71-4d73-bd66-24a1d225f845",
+  "document_config": {
+    "title": "Applied Behavior Analysis Treatment Plan",
+    "subtitle": "Comprehensive Assessment and Treatment Strategy",
+    "theme": {
+      "primary_color": "#2c3e50",
+      "secondary_color": "#34495e",
+      "accent_color": "#3498db",
+      "header_bg": "#34495e",
+      "table_header_bg": "#34495e",
+      "table_alt_row_bg": "#f8f9fa"
+    },
+    "fonts": {
+      "heading": "Calibri",
+      "body": "Calibri",
+      "heading_size": "14pt",
+      "body_size": "11pt"
+    },
+    "sections": {
+      "display_as_boxes": ["Biopsychosocial Information", "Recommendations"],
+      "use_tables_for_repeatables": true
+    },
+    "field_display_rules": {
+      "repeatable": {
+        "style": "table",
+        "bordered": true,
+        "alternating_rows": true,
+        "collapse_empty": true
+      },
+      "textarea": {
+        "style": "box",
+        "border_left": true
+      }
+    }
+  },
+  "plan_data": {
+    "Biopsychosocial Information": {
+      "Client Name": "Emma Johnson",
+      "Client ID": "ASD-2024-001234",
+      "Date of Birth": "2018-03-15",
+      "Insurance Provider": "Blue Cross Blue Shield",
+      "BCBA Name": "Dr. Sarah Martinez, BCBA",
+      "Plan Effective Date": "2025-11-14",
+      "Plan Expiration Date": "2026-11-14",
+      "Relevant Medical or Psychiatric History": "<p>Emma was diagnosed with <strong>Autism Spectrum Disorder (ASD)</strong> at age 3. She has no significant medical conditions but has a history of:</p><ul><li>Sensory processing difficulties</li><li>Sleep disturbances</li><li>Mild anxiety in new situations</li></ul><p>Current medications: <em>None</em></p>",
+      "Family and Social Context": "<p>Emma lives with both parents and her 10-year-old brother. Family is supportive and actively engaged in therapy.</p><p>Home environment includes:</p><ul><li>Dedicated therapy space</li><li>Visual supports throughout the home</li><li>Consistent daily routines</li></ul>"
+    },
+    "Narrative": {
+      "Summary of Assessment Findings": "<h3>Assessment Overview</h3><p>Emma was assessed using the <strong>VB-MAPP</strong> and <strong>ABLLS-R</strong> assessment tools. Key findings include:</p><ol><li>Language skills at approximately 18-month level</li><li>Strong visual learning abilities</li><li>Challenges with vocal imitation and conversational skills</li><li>Good compliance with structured tasks</li></ol><blockquote><p>Emma demonstrates significant potential for growth in communication and social interaction domains.</p></blockquote>",
+      "Client Strengths": "<p>Emma's notable strengths include:</p><ul><li><strong>Visual Learning:</strong> Quickly responds to visual cues and supports</li><li><strong>Task Completion:</strong> Shows persistence with preferred activities</li><li><strong>Family Support:</strong> Highly engaged and supportive family system</li><li><strong>Motivators:</strong> Enjoys books, puzzles, and music activities</li></ul>"
+    },
+    "Treatment Goals": {
+      "Goal Summary": "<p>Treatment will focus on the following priority areas:</p><ol><li><strong>Communication:</strong> Increase functional communication using PECS and vocal approximations</li><li><strong>Social Skills:</strong> Improve peer interaction and joint attention</li><li><strong>Adaptive Behavior:</strong> Develop self-care and independence skills</li><li><strong>Behavior Reduction:</strong> Decrease tantrum behaviors through replacement skill training</li></ol>"
+    }
+  },
+  "template_structure": {
+    "sections": [
+      {
+        "name": "Biopsychosocial Information",
+        "fields": [
+          {"label": "Client Name", "type": "text"},
+          {"label": "Client ID", "type": "text"},
+          {"label": "Date of Birth", "type": "date"},
+          {"label": "Insurance Provider", "type": "dropdown"},
+          {"label": "BCBA Name", "type": "text"},
+          {"label": "Plan Effective Date", "type": "date"},
+          {"label": "Plan Expiration Date", "type": "date"},
+          {"label": "Relevant Medical or Psychiatric History", "type": "textarea"},
+          {"label": "Family and Social Context", "type": "textarea"}
+        ]
+      },
+      {
+        "name": "Narrative",
+        "fields": [
+          {"label": "Summary of Assessment Findings", "type": "textarea"},
+          {"label": "Client Strengths", "type": "textarea"}
+        ]
+      },
+      {
+        "name": "Treatment Goals",
+        "fields": [
+          {"label": "Goal Summary", "type": "textarea"}
+        ]
+      }
+    ]
+  }
+}
